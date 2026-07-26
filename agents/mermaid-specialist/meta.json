@@ -1,5 +1,6 @@
 {
   "author": "softaworks",
   "git-repository": "https://github.com/softaworks/agent-toolkit.git",
-  "dir-within-repository": "agents"
+  "dir-within-repository": "agents",
+  "files": ["mermaid-diagram-specialist.md"]
 }
